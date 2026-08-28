@@ -1,0 +1,3239 @@
+
+<html>
+<head>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const SUPABASE_URL = "https://ueohsgwmaooagdtgiwvu.supabase.co";
+
+const SUPABASE_KEY = "sb_publishable_HleJweJQHlJSQbbvIFK7YA_-rtEsCRx";
+
+const supabase = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+);
+</script>
+
+<meta charset="UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lash Addicto | Luxury Lash Studio</title>
+
+    <link rel="icon" type="image/png"
+    href="https://www.image2url.com/r2/default/images/1787842625157-79869e3a-057d-4dc7-822e-87977a420407.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+/* =====================================================
+   RESET
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#fff8fb;
+    color:#24151d;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button,
+input,
+select,
+textarea{
+    font-family:inherit;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 72px;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 9999;
+
+    background: rgba(10, 5, 8, 0.55);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+
+    border-bottom: 1px solid rgba(255,255,255,.12);
+}
+
+.logo img {
+    height: 45px;
+    width: auto;
+    display: block;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 32px;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.navbar nav a:hover {
+    color: #ff8fb1;
+}
+
+.nav-book {
+    background: pink;
+    color: white;
+    border: 1px solid #ff8eae;
+    border-radius: 30px;
+    padding: 10px 18px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.nav-book:hover {
+    background: #ff8eae;
+    color: #17070d;
+}
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero{
+    min-height:100vh;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    color:white;
+
+    position:relative;
+
+    background:
+    linear-gradient(
+        rgba(35,0,20,.40),
+        rgba(20,0,12,.75)
+    ),
+    url("https://www.image2url.com/r2/default/images/1787829536387-28e5c0ba-c0ab-4b8f-bd56-3ad9ec3f789d.png");
+
+
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    max-width:850px;
+    padding:30px;
+    position:absolute;
+    left:50%;
+    top:68%;
+    transform:translate(-50%, -50%);
+    width:90%;
+}
+
+.
+eyebrow{
+    font-size:11px;
+    letter-spacing:5px;
+    text-transform:uppercase;
+    margin-bottom:20px;
+}
+.hero h1{
+    font-family:'DM Serif Display',serif;
+    font-size:clamp(70px,11vw,140px);
+    font-weight:normal;
+    line-height:.95;
+}
+
+.hero h1 span{
+    display:block;
+    color:#ff4ba8;
+}
+
+.hero-description{
+    max-width:600px;
+    margin:30px auto;
+
+    line-height:1.9;
+
+    font-size:14px;
+}
+
+.nav-book {
+    background: pink;
+    color: white;
+    border: 1px solid #ff8eae;
+    border-radius: 30px;
+    padding: 10px 18px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.nav-book:hover {
+    background: #ff8eae;
+    color: #17070d;
+}
+/* ================= GENERAL ================= */
+
+.section {
+    padding: 120px 7%;
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(255,80,140,.12),
+            transparent 35%
+        ),
+        #0b0709;
+}
+
+.section-label {
+    color: #f486a8;
+    letter-spacing: 5px;
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+.section h2,
+.booking-container h2,
+.instagram-section h2 {
+    font-size: clamp(35px,6vw,65px);
+    font-weight: 300;
+    letter-spacing: 3px;
+    margin-bottom: 50px;
+}
+
+/* =====================================================
+   SERVICES
+===================================================== */
+
+.services{
+    background:#fff8fb;
+}
+
+.services-grid{
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+
+    gap:22px;
+}
+
+.service-card{
+    background:white;
+
+    border:1px solid #eadde3;
+
+    padding:38px 30px;
+
+    text-align:center;
+
+    position:relative;
+
+    transition:.35s;
+}
+
+.service-card:hover{
+    transform:translateY(-7px);
+
+    box-shadow:
+    0 20px 45px rgba(80,0,40,.12);
+}
+
+.service-card.featured{
+    border:2px solid #d90075;
+}
+
+.popular{
+    position:absolute;
+
+    top:0;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    background:#d90075;
+
+    color:white;
+
+    padding:7px 18px;
+
+    font-size:8px;
+
+    letter-spacing:2px;
+}
+
+.service-icon{
+    font-size:25px;
+
+    color:#d90075;
+
+    margin-bottom:18px;
+}
+
+.service-card h3{
+    font-family:'DM Serif Display',serif;
+
+    font-size:28px;
+
+    font-weight:normal;
+}
+
+.service-card p{
+    color:#756970;
+
+    font-size:12px;
+
+    line-height:1.8;
+
+    margin:15px 0 25px;
+}
+
+.service-info{
+    display:flex;
+    justify-content:space-between;
+
+    align-items:center;
+
+    border-top:1px solid #eee;
+
+    padding-top:18px;
+
+    margin-bottom:20px;
+}
+
+.service-info strong{
+    font-size:18px;
+}
+
+.service-info span{
+    font-size:10px;
+    color:#888;
+}
+
+.service-card button{
+    width:100%;
+
+    padding:13px;
+
+    background:transparent;
+
+    border:1px solid #24151d;
+
+    cursor:pointer;
+
+    font-size:9px;
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+
+    transition:.3s;
+}
+
+.service-card button:hover{
+    background:#d90075;
+
+    border-color:#d90075;
+
+    color:white;
+;
+}
+
+/* ================= ABOUT ================= */
+
+.about {
+    padding: 120px 7%;
+    background: linear-gradient(135deg,#17090f,#050304);
+}
+
+.glass-card {
+    max-width: 850px;
+    margin: auto;
+    padding: 60px;
+
+    background: rgba(255,255,255,.055);
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 30px;
+
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+
+    box-shadow:
+        inset 0 1px rgba(255,255,255,.15),
+        0 30px 80px rgba(0,0,0,.4);
+
+    text-align: center;
+}
+
+.glass-card h2 {
+    font-size: 45px;
+    font-weight: 300;
+    margin-bottom: 25px;
+}
+
+.glass-card p {
+    color: rgba(255,255,255,.72);
+    line-height: 1.9;
+    margin: 12px 0;
+}
+
+/* =====================================================
+   PRICE LIST
+===================================================== */
+
+.price-list{
+    background:#19000d;
+
+    color:white;
+
+    padding:100px 7%;
+}
+
+.price-box{
+    max-width:850px;
+
+    margin:auto;
+
+    border:1px solid rgba(255,255,255,.18);
+
+    padding:50px 45px;
+
+    background:
+    radial-gradient(
+        circle at center,
+        rgba(217,0,117,.18),
+        transparent 60%
+    );
+}
+
+.price-heading{
+    text-align:center;
+
+    margin-bottom:40px;
+}
+
+.price-heading h2{
+    font-family:'DM Serif Display',serif;
+
+    font-size:50px;
+
+    font-weight:normal;
+}
+
+.price-heading p{
+    color:#ff4ba8;
+
+    text-transform:uppercase;
+
+    letter-spacing:4px;
+
+    font-size:9px;
+}
+
+.price-category{
+    color:#ff4ba8;
+
+    font-size:11px;
+
+    letter-spacing:4px;
+
+    margin:30px 0 10px;
+}
+
+.price-row{
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:14px 0;
+
+    border-bottom:1px dotted rgba(255,255,255,.25);
+}
+
+.price-row span:first-child{
+    font-size:14px;
+}
+
+.dots{
+    flex:1;
+
+    border-bottom:1px dotted #777;
+
+    height:1px;
+}
+
+.price{
+    font-weight:600;
+
+    white-space:nowrap;
+}
+
+.price-policies{
+    margin-top:35px;
+
+    display:grid;
+
+    gap:15px;
+}
+
+.price-policy{
+    display:flex;
+
+    gap:15px;
+
+    align-items:flex-start;
+}
+
+.price-policy i{
+    color:#ff2991;
+
+    font-size:20px;
+
+    width:25px;
+}
+
+.price-policy p{
+    color:#ddd;
+
+    font-size:11px;
+
+    line-height:1.7;
+}
+
+.price-policy strong{
+    color:white;
+}
+
+
+/* =====================================================
+   GALLERY
+===================================================== */
+
+.gallery-section{
+    padding:110px 7%;
+
+    background:#f7e9ef;
+
+    text-align:center;
+}
+
+.gallery{
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:15px;
+}
+
+.gallery-item{
+    height:390px;
+
+    overflow:hidden;
+}
+
+.gallery-item img{
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.6s;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.08);
+}
+
+.instagram-btn{
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    border:1px solid #24151d;
+
+    padding:15px 25px;
+
+    margin-top:35px;
+
+    font-size:10px;
+
+    letter-spacing:1px;
+
+    transition:.3s;
+}
+
+.instagram-btn:hover{
+    background:#24151d;
+
+    color:white;
+}
+
+
+/* ================= ABOUT ================= */
+
+.about {
+    padding: 120px 7%;
+    background: linear-gradient(135deg,#17090f,#050304);
+}
+
+.glass-card {
+    max-width: 850px;
+    margin: auto;
+    padding: 60px;
+
+    background: rgba(255,255,255,.055);
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 30px;
+
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+
+    box-shadow:
+        inset 0 1px rgba(255,255,255,.15),
+        0 30px 80px rgba(0,0,0,.4);
+
+    text-align: center;
+}
+
+.glass-card h2 {
+    font-size: 45px;
+    font-weight: 300;
+    margin-bottom: 25px;
+}
+
+.glass-card p {
+    color: rgba(255,255,255,.72);
+    line-height: 1.9;
+    margin: 12px 0;
+}
+
+/* =====================================================
+   BOOKING
+===================================================== */
+
+.booking{
+    background:#24151d;
+
+    color:white;
+
+    padding:110px 7%;
+}
+
+.booking .line{
+    background:#ff2991;
+}
+
+.booking-form{
+    max-width:850px;
+
+    margin:auto;
+}
+
+.form-row{
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:20px;
+}
+
+.input-group{
+    margin-bottom:22px;
+}
+
+.input-group label{
+    display:block;
+
+    font-size:9px;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    margin-bottom:9px;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea{
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #5d4c54;
+
+    background:#302229;
+
+    color:white;
+
+    outline:none;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus{
+    border-color:#ff2991;
+}
+
+.input-group select option{
+    background:#302229;
+}
+
+.input-group textarea{
+    resize:vertical;
+}
+
+
+/* =====================================================
+   CALENDAR
+===================================================== */
+
+.booking-calendar{
+    background:#302229;
+
+    border:1px solid #5d4c54;
+
+    padding:20px;
+}
+
+.calendar-header{
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    margin-bottom:20px;
+}
+
+.calendar-header h3{
+    font-family:'DM Serif Display',serif;
+
+    font-size:22px;
+
+    font-weight:normal;
+}
+
+.calendar-header button{
+    width:35px;
+    height:35px;
+
+    border:1px solid #5d4c54;
+
+    background:transparent;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.calendar-header button:hover{
+    background:#d90075;
+
+    border-color:#d90075;
+}
+
+.calendar-weekdays,
+.calendar-days{
+    display:grid;
+
+    grid-template-columns:repeat(7,1fr);
+
+    gap:7px;
+}
+
+.calendar-weekdays{
+    margin-bottom:8px;
+}
+
+.calendar-weekdays span{
+    text-align:center;
+
+    font-size:8px;
+
+    color:#aaa;
+
+    text-transform:uppercase;
+
+    letter-spacing:.5px;
+}
+
+.calendar-day{
+    min-height:42px;
+
+    border:1px solid transparent;
+
+    background:#241a20;
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    position:relative;
+
+    font-size:11px;
+
+    cursor:pointer;
+
+    transition:.25s;
+}
+
+.calendar-day:hover.open{
+    border-color:#ff2991;
+
+    transform:scale(1.04);
+}
+
+.calendar-day.empty{
+    background:transparent;
+
+    cursor:default;
+}
+
+.calendar-day.closed{
+    background:#351f28;
+
+    color:#777;
+
+    cursor:not-allowed;
+}
+
+.calendar-day.closed::after{
+    content:"";
+
+    position:absolute;
+
+    bottom:5px;
+
+    width:4px;
+    height:4px;
+
+    border-radius:50%;
+
+    background:#d93636;
+}
+
+.calendar-day.open::after{
+    content:"";
+
+    position:absolute;
+
+    bottom:5px;
+
+    width:4px;
+    height:4px;
+
+    border-radius:50%;
+
+    background:#39c77a;
+}
+
+.calendar-day.selected{
+    background:#d90075;
+
+    border-color:#ff2991;
+
+    color:white;
+}
+
+.calendar-day.selected::after{
+    background:white;
+}
+
+.calendar-legend{
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    margin-top:20px;
+
+    font-size:9px;
+
+    color:#bbb;
+}
+
+.calendar-legend span{
+    display:flex;
+
+    align-items:center;
+
+    gap:7px;
+}
+
+.open-dot,
+.closed-dot{
+    width:7px;
+    height:7px;
+
+    border-radius:50%;
+
+    display:inline-block;
+}
+
+.open-dot{
+    background:#39c77a;
+}
+
+.closed-dot{
+    background:#d93636;
+}
+
+.selected-date{
+    text-align:center;
+
+    margin-top:15px;
+
+    color:#ff2991;
+
+    font-size:10px;
+}
+
+
+/* =====================================================
+   BOOKING BUTTON
+===================================================== */
+
+.booking-button{
+    width:100%;
+
+    border:none;
+
+    padding:17px;
+
+    background:#d90075;
+
+    color:white;
+
+    font-size:10px;
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.booking-button:hover{
+    background:#ff2991;
+
+    transform:translateY(-3px);
+}
+
+
+/* =====================================================
+   POLICIES
+===================================================== */
+
+.policy-section{
+    background:#fff8fb;
+}
+
+.policy-grid{
+    max-width:1100px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:20px;
+}
+
+.policy{
+    text-align:center;
+
+    padding:25px;
+}
+
+.policy i{
+    color:#d90075;
+
+    font-size:25px;
+
+    margin-bottom:18px;
+}
+
+.policy h3{
+    font-family:'DM Serif Display',serif;
+
+    font-size:23px;
+
+    font-weight:normal;
+
+    margin-bottom:10px;
+}
+
+.policy p{
+    color:#756970;
+
+    font-size:11px;
+
+    line-height:1.8;
+}
+
+
+/* =====================================================
+   CONTACT
+===================================================== */
+
+.contact{
+    padding:110px 7%;
+
+    background:#f7e9ef;
+}
+
+.contact-grid{
+    max-width:900px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+}
+
+.contact-card{
+    background:white;
+
+    padding:40px 20px;
+
+    text-align:center;
+
+    border:1px solid #eadde3;
+
+    transition:.3s;
+}
+
+.contact-card:hover{
+    transform:translateY(-5px);
+}
+
+.contact-card i{
+    color:#d90075;
+
+    font-size:27px;
+
+    margin-bottom:15px;
+}
+
+.contact-card h3{
+    font-family:'DM Serif Display',serif;
+
+    font-size:24px;
+
+    font-weight:normal;
+}
+
+.contact-card p{
+    color:#777;
+
+    font-size:11px;
+
+    margin-top:5px;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer{
+    background:#19000d;
+
+    color:white;
+
+    text-align:center;
+
+    padding:60px 20px;
+}
+
+.footer-logo img {
+    height: 70px;
+    width: auto;
+    display: block;
+    margin: 0 auto;
+}
+footer p{
+    color:#bdb3b7;
+
+    font-size:11px;
+
+    margin-top:15px;
+}
+
+.social{
+    margin-top:25px;
+}
+
+.social a{
+    font-size:22px;
+
+    color:#ff2991;
+}
+
+
+/* =====================================================
+   SUCCESS POPUP
+===================================================== */
+
+.popup{
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.78);
+
+    display:none;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:20px;
+
+    z-index:3000;
+}
+
+.popup.show{
+    display:flex;
+}
+
+.popup-box{
+    max-width:450px;
+
+    width:100%;
+
+    background:white;
+
+    color:#24151d;
+
+    padding:50px 35px;
+
+    text-align:center;
+
+    position:relative;
+}
+
+.popup-box i{
+    color:#d90075;
+
+    font-size:55px;
+
+    margin-bottom:20px;
+}
+
+.popup-box h2{
+    font-family:'DM Serif Display',serif;
+
+    font-size:35px;
+
+    font-weight:normal;
+}
+
+.popup-box p{
+    color:#777;
+
+    font-size:12px;
+
+    line-height:1.8;
+
+    margin:15px 0 25px;
+}
+
+.close-popup{
+    position:absolute;
+
+    top:12px;
+
+    right:18px;
+
+    background:none;
+
+    border:none;
+
+    font-size:28px;
+
+    cursor:pointer;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:1000px){
+
+    .nav-links{
+        gap:16px;
+    }
+
+    .services-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .gallery{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .policy-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+
+@media(max-width:750px){
+
+    .navbar{
+        height:70px;
+    }
+
+    .nav-links{
+        display:none;
+
+        position:absolute;
+
+        top:70px;
+
+        left:0;
+
+        width:100%;
+
+        background:white;
+
+        flex-direction:column;
+
+        padding:25px;
+
+        gap:20px;
+
+        box-shadow:0 15px 30px rgba(0,0,0,.08);
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    .book-nav{
+        display:none;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .hero h1{
+        font-size:65px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+    }
+
+    .section,
+    .gallery-section,
+    .booking,
+    .contact,
+    .price-list{
+        padding:80px 5%;
+    }
+
+    .section-title h2{
+        font-size:42px;
+    }
+
+    .services-grid{
+        grid-template-columns:1fr;
+    }
+
+    .price-box{
+        padding:35px 20px;
+    }
+
+    .price-heading h2{
+        font-size:40px;
+    }
+
+    .about{
+        grid-template-columns:1fr;
+    }
+
+    .about-image{
+        min-height:500px;
+    }
+
+    .about-content{
+        padding:70px 8%;
+    }
+
+    .about-content h2{
+        font-size:46px;
+    }
+
+    .form-row{
+        grid-template-columns:1fr;
+
+        gap:0;
+    }
+
+    .policy-grid{
+        grid-template-columns:1fr;
+    }
+
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .calendar-day{
+        min-height:38px;
+    }
+}
+
+
+@media(max-width:450px){
+
+    .logo{
+        font-size:20px;
+    }
+
+    .hero h1{
+        font-size:55px;
+    }
+
+    .hero-description{
+        font-size:12px;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+
+    .gallery-item{
+        height:350px;
+    }
+
+    .price-row{
+        font-size:12px;
+    }
+
+    .price-row span:first-child{
+        font-size:12px;
+    }
+
+    .calendar-weekdays span{
+        font-size:7px;
+    }
+
+    .calendar-days{
+        gap:4px;
+    }
+
+    .calendar-day{
+        min-height:35px;
+        font-size:10px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVIGATION
+     ===================================================== -->
+
+<header class="navbar">
+
+<div class="logo">
+    <img src="https://www.image2url.com/r2/default/images/1787842625157-79869e3a-057d-4dc7-822e-87977a420407.png" 
+         alt="Lash Addicto">
+</div>
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#services">SERVICES</a>
+        <a href="#prices">PRICES</a>
+        <a href="#booking">BOOK</a>
+    </nav>
+
+    <button class="nav-book" onclick="scrollToBooking()">
+        BOOK NOW
+    </button>
+
+</header>
+
+
+<!-- =====================================================
+     FIRST PAGE / HERO
+     ===================================================== -->
+
+<section id="home" class="hero">
+
+    <div class="hero-image"></div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <p class="small-title">
+            LASH ADDICTO CO
+        </p>
+
+      
+      <h1>ENHANCE YOUR
+            <span>NATURAL BEAUTY</span>
+        </h1>
+
+        <p class="hero-text">
+            Luxury lashes. Beautiful results.
+            Your next lash obsession starts here.
+        </p>
+
+    <button class="nav-book" onclick="scrollToBooking()">
+        BOOK your Appointment
+    </button>
+    </div>
+
+</section>
+
+
+
+
+
+<!-- =====================================================
+     SERVICES
+===================================================== -->
+
+<section class="section services" id="services">
+
+    <div class="section-title">
+
+        <small>
+            OUR SERVICES
+        </small>
+
+        <h2>
+            Choose Your Look
+        </h2>
+
+        <div class="line"></div>
+
+    </div>
+
+
+    <div class="services-grid">
+
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                <i class="fa-solid fa-eye"></i>
+            </div>
+
+            <h3>
+                Classic Lashes
+            </h3>
+
+            <p>
+                A clean and natural lash enhancement
+                for an effortless everyday look.
+            </p>
+
+            <div class="service-info">
+
+                <strong>
+                    300 Rupees
+                </strong>
+
+                <span>
+                    Classic
+                </span>
+
+            </div>
+
+            <button onclick="chooseService('Classic Lashes')">
+                Book This Service
+            </button>
+
+        </div>
+
+
+        <div class="service-card featured">
+
+            <div class="popular">
+                MOST POPULAR
+            </div>
+
+            <div class="service-icon">
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <h3>
+                Hybrid Lashes
+            </h3>
+
+            <p>
+                A beautiful combination that gives
+                extra fullness while staying elegant.
+            </p>
+
+            <div class="service-info">
+
+                <strong>
+                    450 Rupees
+                </strong>
+
+                <span>
+                    Hybrid
+                </span>
+
+            </div>
+
+            <button onclick="chooseService('Hybrid Lashes')">
+                Book This Service
+            </button>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                <i class="fa-solid fa-heart"></i>
+            </div>
+
+            <h3>
+                Volume Lashes
+            </h3>
+
+            <p>
+                Soft volume fans for a fuller,
+                glamorous lash appearance.
+            </p>
+
+            <div class="service-info">
+
+                <strong>
+                    550 Rupees
+                </strong>
+
+                <span>
+                    Volume
+                </span>
+
+            </div>
+
+            <button onclick="chooseService('Volume Lashes')">
+                Book This Service
+            </button>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                <i class="fa-solid fa-gem"></i>
+            </div>
+
+            <h3>
+                Mega Volume
+            </h3>
+
+            <p>
+                Maximum drama and intensity for
+                a bold luxury lash look.
+            </p>
+
+            <div class="service-info">
+
+                <strong>
+                    650 Rupees
+                </strong>
+
+                <span>
+                    Mega
+                </span>
+
+            </div>
+
+            <button onclick="chooseService('Mega Volume')">
+                Book This Service
+            </button>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                <i class="fa-solid fa-scissors"></i>
+            </div>
+
+            <h3>
+                Lash Removal
+            </h3>
+
+            <p>
+                Professional and gentle removal
+                of existing lash extensions.
+            </p>
+
+            <div class="service-info">
+
+                <strong>
+                    200 Rupees
+                </strong>
+
+                <span>
+                    Removal
+                </span>
+
+            </div>
+
+            <button onclick="chooseService('Lash Removal')">
+                Book This Service
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     PRICE LIST
+===================================================== -->
+
+<section class="price-list" id="prices">
+
+    <div class="price-box">
+
+        <div class="price-heading">
+
+            <p>
+                Lash Addicto
+            </p>
+
+            <h2>
+                Price List
+            </h2>
+
+        </div>
+
+
+        <div class="price-category">
+            CLUSTER LASHES
+        </div>
+
+
+        <div class="price-row">
+
+            <span>Classic Lashes</span>
+
+            <div class="dots"></div>
+
+            <span class="price">
+                300 Rupees
+            </span>
+
+        </div>
+
+
+        <div class="price-row">
+
+            <span>Hybrid Lashes</span>
+
+            <div class="dots"></div>
+
+            <span class="price">
+                450 Rupees
+            </span>
+
+        </div>
+
+
+        <div class="price-row">
+
+            <span>Volume Lashes</span>
+
+            <div class="dots"></div>
+
+            <span class="price">
+                550 Rupees
+            </span>
+
+        </div>
+
+
+        <div class="price-row">
+
+            <span>Mega Volume</span>
+
+            <div class="dots"></div>
+
+            <span class="price">
+                650 Rupees
+            </span>
+
+        </div>
+
+
+        <div class="price-category">
+            ADDITIONAL
+        </div>
+
+
+        <div class="price-row">
+
+            <span>Lash Removal</span>
+
+            <div class="dots"></div>
+
+            <span class="price">
+                200 Rupees
+            </span>
+
+        </div>
+
+
+        <div class="price-category">
+            POLICY
+        </div>
+
+
+        <div class="price-policies">
+
+            <div class="price-policy">
+
+                <i class="fa-regular fa-calendar-check"></i>
+
+                <p>
+                    If lashes fall off within
+                    <strong>3 days</strong>,
+                    a refill of
+                    <strong>150 Rupees</strong>
+                    will be required.
+                </p>
+
+            </div>
+
+
+            <div class="price-policy">
+
+                <i class="fa-regular fa-clock"></i>
+
+                <p>
+                    <strong>
+                        Emergency / Same Day Appointment
+                    </strong>
+                    will have an additional
+                    <strong>
+                        200 Rupees
+                    </strong>
+                    added to the original.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     GALLERY
+===================================================== -->
+
+<section class="gallery-section" id="gallery">
+
+    <div class="section-title">
+
+        <small>
+            OUR WORK
+        </small>
+
+        <h2>
+            Lash Gallery
+        </h2>
+
+        <div class="line"></div>
+
+    </div>
+
+
+    <div class="gallery">
+
+        <div class="gallery-item">
+
+            <img
+            src="https://www.image2url.com/r2/default/images/1787839127786-4e551d37-ac03-44f7-893c-84b65c25ca08.png"
+            alt="Lash style">
+
+        </div>
+
+
+        <div class="gallery-item">
+
+            <img
+            src="https://www.image2url.com/r2/default/images/1787839143702-5c9b4109-b507-4082-909e-fd15390e5e80.png"
+            alt="Beauty lashes">
+
+        </div>
+
+
+        <div class="gallery-item">
+
+            <img
+            src="https://www.image2url.com/r2/default/images/1787839137465-ae22fc06-e3d1-4de7-921e-14991a408996.png"
+            alt="Lash beauty">
+
+        </div>
+
+
+        <div class="gallery-item">
+
+            <img
+            src="https://www.image2url.com/r2/default/images/1787839219183-d1f8b144-813c-4887-9263-c09569e84163.png"
+            alt="Beauty treatment">
+
+        </div>
+
+    </div>
+
+
+    <a
+    href="https://www.instagram.com/lash_addictco/"
+    target="_blank"
+    class="instagram-btn">
+
+        <i class="fa-brands fa-instagram"></i>
+
+        Follow @lash_addictco
+
+    </a>
+
+</section>
+
+
+
+
+<!-- =====================================================
+     BOOKING
+===================================================== -->
+
+<section class="booking" id="booking">
+
+    <div class="section-title">
+
+        <small>
+            BOOK YOUR APPOINTMENT
+        </small>
+
+        <h2>
+            Let's Get You Addicted
+        </h2>
+
+        <div class="line"></div>
+
+    </div>
+
+
+    <form class="booking-form" id="bookingForm">
+
+
+        <div class="form-row">
+
+            <div class="input-group">
+
+                <label>
+                    Full Name
+                </label>
+
+                <input
+                type="text"
+                id="clientName"
+                placeholder="Enter your name"
+                required>
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>
+                    Phone Number
+                </label>
+
+                <input
+                type="tel"
+                id="clientPhone"
+                placeholder="Enter your number"
+                required>
+
+            </div>
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label>
+                Service
+            </label>
+
+            <select id="serviceSelect" required>
+
+                <option value="">
+                    Select a service
+                </option>
+
+                <option value="Classic Lashes">
+                    Classic Lashes — 300 Rupees
+                </option>
+
+                <option value="Hybrid Lashes">
+                    Hybrid Lashes — 450 Rupees
+                </option>
+
+                <option value="Volume Lashes">
+                    Volume Lashes — 550 Rupees
+                </option>
+
+                <option value="Mega Volume">
+                    Mega Volume — 650 Rupees
+                </option>
+
+                <option value="Lash Removal">
+                    Lash Removal — 200 Rupees
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- CALENDAR -->
+
+        <div class="input-group">
+
+            <label>
+                Preferred Date
+            </label>
+
+
+            <div class="booking-calendar">
+
+
+                <div class="calendar-header">
+
+                    <button
+                    type="button"
+                    onclick="previousMonth()">
+
+                        <i class="fa-solid fa-chevron-left"></i>
+
+                    </button>
+
+
+                    <h3 id="calendarMonth">
+                        Loading...
+                    </h3>
+
+
+                    <button
+                    type="button"
+                    onclick="nextMonth()">
+
+                        <i class="fa-solid fa-chevron-right"></i>
+
+                    </button>
+
+                </div>
+
+
+                <div class="calendar-weekdays">
+
+                    <span>Sun</span>
+                    <span>Mon</span>
+                    <span>Tue</span>
+                    <span>Wed</span>
+                    <span>Thu</span>
+                    <span>Fri</span>
+                    <span>Sat</span>
+
+                </div>
+
+
+                <div
+                class="calendar-days"
+                id="calendarDays">
+                </div>
+
+
+                <div class="calendar-legend">
+
+                    <span>
+
+                        <i class="open-dot"></i>
+
+                        Open
+
+                    </span>
+
+
+                    <span>
+
+                        <i class="closed-dot"></i>
+
+                        Closed
+
+                    </span>
+
+                </div>
+
+
+                <input
+                type="hidden"
+                id="appointmentDate"
+                required>
+
+
+                <p
+                class="selected-date"
+                id="selectedDate">
+
+                    Select an open date
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- TIME -->
+
+        <div class="input-group">
+
+            <label>
+                Preferred Time
+            </label>
+
+            <select
+            id="appointmentTime"
+            required>
+
+                <option value="">
+                    Select a time
+                </option>
+
+                <option value="09:00">
+                    09:00
+                </option>
+
+                <option value="10:00">
+                    10:00
+                </option>
+
+                <option value="11:00">
+                    11:00
+                </option>
+
+                <option value="12:00">
+                    12:00
+                </option>
+
+                <option value="13:00">
+                    13:00
+                </option>
+
+                <option value="14:00">
+                    14:00
+                </option>
+
+                <option value="15:00">
+                    15:00
+                </option>
+
+                <option value="16:00">
+                    16:00
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- SAME DAY -->
+
+        <div class="input-group">
+
+            <label>
+                Emergency / Same Day?
+            </label>
+
+            <select id="sameDay">
+
+                <option value="No">
+                    No
+                </option>
+
+                <option value="Yes">
+                    Yes — Additional 200 Rupees
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- MESSAGE -->
+
+        <div class="input-group">
+
+            <label>
+                Message
+            </label>
+
+            <textarea
+            id="clientMessage"
+            rows="4"
+            placeholder="Anything we should know?"></textarea>
+
+        </div>
+
+
+        <button
+        type="submit"
+        class="booking-button">
+
+            Confirm Booking
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- =====================================================
+     POLICIES
+===================================================== -->
+
+<section
+class="section policy-section"
+id="policies">
+
+    <div class="section-title">
+
+        <small>
+            BEFORE YOUR APPOINTMENT
+        </small>
+
+        <h2>
+            Booking Policies
+        </h2>
+
+        <div class="line"></div>
+
+    </div>
+
+
+    <div class="policy-grid">
+
+
+        <div class="policy">
+
+            <i class="fa-solid fa-calendar-check"></i>
+
+            <h3>
+                3-Day Refill
+            </h3>
+
+            <p>
+                If lashes fall off within 3 days,
+                a refill of 150 Rupees will be required.
+            </p>
+
+        </div>
+
+
+        <div class="policy">
+
+            <i class="fa-solid fa-clock"></i>
+
+            <h3>
+                Same Day
+            </h3>
+
+            <p>
+                Emergency or same-day appointments
+                have an additional 200 Rupees charge.
+            </p>
+
+        </div>
+
+
+        <div class="policy">
+
+            <i class="fa-solid fa-eye"></i>
+
+            <h3>
+                Clean Lashes
+            </h3>
+
+            <p>
+                Please arrive with clean lashes and
+                avoid oil-based products before your visit.
+            </p>
+
+        </div>
+
+
+        <div class="policy">
+
+            <i class="fa-solid fa-heart"></i>
+
+            <h3>
+                Your Comfort
+            </h3>
+
+            <p>
+                Every appointment is designed to give
+                you a comfortable and beautiful experience.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     CONTACT
+===================================================== -->
+
+<section class="contact" id="contact">
+
+    <div class="section-title">
+
+        <small>
+            GET IN TOUCH
+        </small>
+
+        <h2>
+            Contact Lash Addicto
+        </h2>
+
+        <div class="line"></div>
+
+    </div>
+
+
+    <div class="contact-grid">
+
+
+
+
+
+    <a
+    href="https://wa.me/918427459930"
+    target="_blank"
+    class="contact-card">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+        <h3>
+            WhatsApp
+        </h3>
+
+        <p>
+            Chat with us
+        </p>
+
+    </a>
+
+
+    
+
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+<div class="footer-logo">
+    <img src="https://www.image2url.com/r2/default/images/1787842625157-79869e3a-057d-4dc7-822e-87977a420407.png" alt="Lash Addicto">
+</div>
+    <p>
+        Get addicted to your lashes.
+    </p>
+
+    <div class="social">
+    <i class="fa-brands fa-instagram"></i>
+</a>
+</div>
+
+    <p>
+        © 2026 Lash Addicto. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- =====================================================
+     SUCCESS POPUP
+===================================================== -->
+
+<div
+class="popup"
+id="successPopup">
+
+    <div class="popup-box">
+
+        <button
+        class="close-popup"
+        onclick="closePopup()">
+
+            ×
+
+        </button>
+
+
+        <i class="fa-solid fa-circle-check"></i>
+
+
+        <h2>
+            Booking Received
+        </h2>
+
+
+        <p>
+            Thank you for choosing Lash Addicto.
+            Your booking request has been received.
+            We will contact you to confirm your appointment.
+        </p>
+
+
+        <button
+        class="btn btn-dark"
+        onclick="closePopup()">
+
+            Done
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* =====================================================
+   BOOKING SYSTEM — WHATSAPP
+===================================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+
+    /* =================================================
+       CLIENT WHATSAPP NUMBER
+    ================================================= */
+
+    const CLIENT_WHATSAPP = "917710416589";
+
+
+    /* =================================================
+       MOBILE MENU
+    ================================================= */
+
+    window.toggleMenu = function () {
+
+        const menu =
+            document.getElementById("navLinks");
+
+        if (menu) {
+            menu.classList.toggle("active");
+        }
+
+    };
+
+
+    document
+        .querySelectorAll(".nav-links a")
+        .forEach(function (link) {
+
+            link.addEventListener(
+                "click",
+                function () {
+
+                    const menu =
+                        document.getElementById("navLinks");
+
+                    if (menu) {
+                        menu.classList.remove("active");
+                    }
+
+                }
+            );
+
+        });
+
+
+    /* =================================================
+       SCROLL TO BOOKING
+    ================================================= */
+
+    window.scrollToBooking = function () {
+
+        const booking =
+            document.getElementById("booking");
+
+        if (booking) {
+
+            booking.scrollIntoView({
+                behavior: "smooth"
+            });
+
+        }
+
+    };
+
+
+    /* =================================================
+       CHOOSE SERVICE
+    ================================================= */
+
+    window.chooseService = function (service) {
+
+        const serviceSelect =
+            document.getElementById("serviceSelect");
+
+        if (serviceSelect) {
+            serviceSelect.value = service;
+        }
+
+
+        const booking =
+            document.getElementById("booking");
+
+        if (booking) {
+
+            booking.scrollIntoView({
+                behavior: "smooth"
+            });
+
+        }
+
+    };
+
+
+    /* =================================================
+       CALENDAR
+    ================================================= */
+
+    let calendarDate = new Date();
+
+    let selectedBookingDate = null;
+
+
+    /* =================================================
+       CLOSED DATES
+    ================================================= */
+
+    const closedDates = [];
+
+
+    /*
+       Example:
+
+       const closedDates = [
+           "2026-09-15",
+           "2026-09-20"
+       ];
+    */
+
+
+    /* =================================================
+       WEEKLY CLOSED DAYS
+    ================================================= */
+
+    /*
+       0 = Sunday
+       1 = Monday
+       2 = Tuesday
+       3 = Wednesday
+       4 = Thursday
+       5 = Friday
+       6 = Saturday
+
+       Empty means every day is available.
+    */
+
+    const weeklyClosedDays = [];
+
+
+    /* =================================================
+       FORMAT DATE
+    ================================================= */
+
+    function formatDate(date) {
+
+        const year =
+            date.getFullYear();
+
+        const month =
+            String(
+                date.getMonth() + 1
+            ).padStart(2, "0");
+
+        const day =
+            String(
+                date.getDate()
+            ).padStart(2, "0");
+
+        return `${year}-${month}-${day}`;
+
+    }
+
+
+    /* =================================================
+       READABLE DATE
+    ================================================= */
+
+    function readableDate(date) {
+
+        return date.toLocaleDateString(
+            "en-GB",
+            {
+                weekday: "long",
+                day: "numeric",
+                month: "long",
+                year: "numeric"
+            }
+        );
+
+    }
+
+
+    /* =================================================
+       RENDER CALENDAR
+    ================================================= */
+
+    function renderCalendar() {
+
+        const daysContainer =
+            document.getElementById(
+                "calendarDays"
+            );
+
+        const monthTitle =
+            document.getElementById(
+                "calendarMonth"
+            );
+
+
+        /*
+           Stop safely if calendar elements
+           are not found.
+        */
+
+        if (
+            !daysContainer ||
+            !monthTitle
+        ) {
+
+            console.error(
+                "Calendar elements not found."
+            );
+
+            return;
+
+        }
+
+
+        daysContainer.innerHTML = "";
+
+
+        const year =
+            calendarDate.getFullYear();
+
+        const month =
+            calendarDate.getMonth();
+
+
+        const monthName =
+            calendarDate.toLocaleString(
+                "default",
+                {
+                    month: "long"
+                }
+            );
+
+
+        monthTitle.textContent =
+            `${monthName} ${year}`;
+
+
+        /* FIRST DAY OF MONTH */
+
+        const firstDay =
+            new Date(
+                year,
+                month,
+                1
+            ).getDay();
+
+
+        /* DAYS IN MONTH */
+
+        const daysInMonth =
+            new Date(
+                year,
+                month + 1,
+                0
+            ).getDate();
+
+
+        /* EMPTY SPACES */
+
+        for (
+            let i = 0;
+            i < firstDay;
+            i++
+        ) {
+
+            const empty =
+                document.createElement(
+                    "div"
+                );
+
+            empty.className =
+                "calendar-day empty";
+
+            daysContainer.appendChild(
+                empty
+            );
+
+        }
+
+
+        /* TODAY */
+
+        const today =
+            new Date();
+
+        today.setHours(
+            0,
+            0,
+            0,
+            0
+        );
+
+
+        /* CREATE DAYS */
+
+        for (
+            let day = 1;
+            day <= daysInMonth;
+            day++
+        ) {
+
+            const date =
+                new Date(
+                    year,
+                    month,
+                    day
+                );
+
+
+            date.setHours(
+                0,
+                0,
+                0,
+                0
+            );
+
+
+            const dateString =
+                formatDate(date);
+
+
+            const dayElement =
+                document.createElement(
+                    "div"
+                );
+
+
+            dayElement.textContent =
+                day;
+
+
+            /* PAST DATE */
+
+            const isPast =
+                date < today;
+
+
+            /* WEEKLY CLOSED */
+
+            const weeklyClosed =
+                weeklyClosedDays.includes(
+                    date.getDay()
+                );
+
+
+            /* MANUALLY CLOSED */
+
+            const manuallyClosed =
+                closedDates.includes(
+                    dateString
+                );
+
+
+            /* FINAL CLOSED CHECK */
+
+            const isClosed =
+                isPast ||
+                weeklyClosed ||
+                manuallyClosed;
+
+
+            if (isClosed) {
+
+                dayElement.classList.add(
+                    "closed"
+                );
+
+            } else {
+
+                dayElement.classList.add(
+                    "open"
+                );
+
+
+                dayElement.addEventListener(
+                    "click",
+                    function () {
+
+                        selectBookingDate(
+                            date,
+                            dateString,
+                            dayElement
+                        );
+
+                    }
+                );
+
+            }
+
+
+            /* KEEP SELECTED DATE */
+
+            if (
+                selectedBookingDate ===
+                dateString
+            ) {
+
+                dayElement.classList.add(
+                    "selected"
+                );
+
+            }
+
+
+            daysContainer.appendChild(
+                dayElement
+            );
+
+        }
+
+    }
+
+
+    /* =================================================
+       SELECT DATE
+    ================================================= */
+
+    function selectBookingDate(
+        date,
+        dateString,
+        element
+    ) {
+
+        selectedBookingDate =
+            dateString;
+
+
+        /* SAVE DATE TO HIDDEN INPUT */
+
+        const appointmentDate =
+            document.getElementById(
+                "appointmentDate"
+            );
+
+
+        if (appointmentDate) {
+
+            appointmentDate.value =
+                dateString;
+
+        }
+
+
+        /* REMOVE OLD SELECTION */
+
+        document
+            .querySelectorAll(
+                ".calendar-day.selected"
+            )
+            .forEach(function (day) {
+
+                day.classList.remove(
+                    "selected"
+                );
+
+            });
+
+
+        /* ADD NEW SELECTION */
+
+        element.classList.add(
+            "selected"
+        );
+
+
+        /* SHOW READABLE DATE */
+
+        const selectedDate =
+            document.getElementById(
+                "selectedDate"
+            );
+
+
+        if (selectedDate) {
+
+            selectedDate.textContent =
+                `Selected: ${readableDate(date)}`;
+
+        }
+
+    }
+
+
+    /* =================================================
+       PREVIOUS MONTH
+    ================================================= */
+
+    window.previousMonth = function () {
+
+        calendarDate.setMonth(
+            calendarDate.getMonth() - 1
+        );
+
+        renderCalendar();
+
+    };
+
+
+    /* =================================================
+       NEXT MONTH
+    ================================================= */
+
+    window.nextMonth = function () {
+
+        calendarDate.setMonth(
+            calendarDate.getMonth() + 1
+        );
+
+        renderCalendar();
+
+    };
+
+
+    /* =================================================
+       START CALENDAR
+    ================================================= */
+
+    renderCalendar();
+
+
+    /* =================================================
+       BOOKING FORM → WHATSAPP
+    ================================================= */
+
+    const bookingForm =
+        document.getElementById(
+            "bookingForm"
+        );
+
+
+    if (bookingForm) {
+
+        bookingForm.addEventListener(
+            "submit",
+            function (event) {
+
+                event.preventDefault();
+
+
+                /* =====================================
+                   GET CUSTOMER NAME
+                ===================================== */
+
+                const name =
+                    document.getElementById(
+                        "clientName"
+                    )?.value.trim();
+
+
+                /* =====================================
+                   GET PHONE
+                ===================================== */
+
+                const phone =
+                    document.getElementById(
+                        "clientPhone"
+                    )?.value.trim();
+
+
+                /* =====================================
+                   GET SERVICE
+                ===================================== */
+
+                const service =
+                    document.getElementById(
+                        "serviceSelect"
+                    )?.value;
+
+
+                /* =====================================
+                   GET DATE
+                ===================================== */
+
+                const date =
+                    document.getElementById(
+                        "appointmentDate"
+                    )?.value;
+
+
+                /* =====================================
+                   GET TIME
+                ===================================== */
+
+                const time =
+                    document.getElementById(
+                        "appointmentTime"
+                    )?.value;
+
+
+                /* =====================================
+                   GET EMERGENCY OPTION
+                ===================================== */
+
+                let emergency = "";
+
+
+                const emergencySelect =
+                    document.getElementById(
+                        "emergencySelect"
+                    );
+
+
+                if (emergencySelect) {
+
+                    emergency =
+                        emergencySelect.value;
+
+                } else {
+
+                    /*
+                       If the emergency field has a
+                       different ID, try finding the
+                       select by its name.
+                    */
+
+                    const emergencyByName =
+                        document.querySelector(
+                            '[name="emergency"]'
+                        );
+
+
+                    if (emergencyByName) {
+
+                        emergency =
+                            emergencyByName.value;
+
+                    }
+
+                }
+
+
+                /* =====================================
+                   GET MESSAGE
+                ===================================== */
+
+                let message = "";
+
+
+                const messageField =
+                    document.querySelector(
+                        '#bookingForm textarea'
+                    );
+
+
+                if (messageField) {
+
+                    message =
+                        messageField.value.trim();
+
+                }
+
+
+                /* =====================================
+                   CHECK REQUIRED FIELDS
+                ===================================== */
+
+                if (
+                    !name ||
+                    !phone ||
+                    !service ||
+                    !date ||
+                    !time
+                ) {
+
+                    alert(
+                        "Please complete all required fields and select an open date."
+                    );
+
+                    return;
+
+                }
+
+
+                /* =====================================
+                   CREATE WHATSAPP MESSAGE
+                ===================================== */
+
+                const whatsappMessage =
+
+`✨ NEW BOOKING ✨
+
+👤 Customer Name:
+${name}
+
+📱 Customer Phone:
+${phone}
+
+💗 Service:
+${service}
+
+📅 Preferred Date:
+${date}
+
+⏰ Preferred Time:
+${time}
+
+🚨 Emergency / Same Day:
+${emergency || "Not specified"}
+
+💬 Message:
+${message || "No additional message."}
+
+━━━━━━━━━━━━━━━━━━
+Lash Addicto Booking`;
+
+
+                /* =====================================
+                   CREATE WHATSAPP URL
+                ===================================== */
+
+                const whatsappURL =
+                    "https://wa.me/" +
+                    CLIENT_WHATSAPP +
+                    "?text=" +
+                    encodeURIComponent(
+                        whatsappMessage
+                    );
+
+
+                /* =====================================
+                   OPEN WHATSAPP
+                ===================================== */
+
+                window.open(
+                    whatsappURL,
+                    "_blank"
+                );
+
+
+                /* =====================================
+                   RESET FORM
+                ===================================== */
+
+                bookingForm.reset();
+
+
+                /* RESET SELECTED DATE */
+
+                selectedBookingDate =
+                    null;
+
+
+                const selectedDate =
+                    document.getElementById(
+                        "selectedDate"
+                    );
+
+
+                if (selectedDate) {
+
+                    selectedDate.textContent =
+                        "Select an open date";
+
+                }
+
+
+                /* REDRAW CALENDAR */
+
+                renderCalendar();
+
+            }
+        );
+
+    }
+
+
+    /* =================================================
+       CLOSE POPUP
+    ================================================= */
+
+    window.closePopup = function () {
+
+        const successPopup =
+            document.getElementById(
+                "successPopup"
+            );
+
+
+        if (successPopup) {
+
+            successPopup.classList.remove(
+                "show"
+            );
+
+        }
+
+    };
+
+
+    /* =================================================
+       CLICK OUTSIDE POPUP
+    ================================================= */
+
+    const successPopup =
+        document.getElementById(
+            "successPopup"
+        );
+
+
+    if (successPopup) {
+
+        successPopup.addEventListener(
+            "click",
+            function (event) {
+
+                if (
+                    event.target ===
+                    successPopup
+                ) {
+
+                    closePopup();
+
+                }
+
+            }
+        );
+
+    }
+
+});
+
+</script>>
